@@ -1,0 +1,19 @@
+{
+  "placement": {
+    "type": "minecraft:random_spread",
+    "spread_type": "linear",
+    "salt": 14357621,
+    "separation": 2,
+    "spacing": 10
+  },
+  "structures": [
+    {
+      "structure": "lushbadlands:ocean_ruin_cold",
+      "weight": 1
+    },
+    {
+      "structure": "lushbadlands:ocean_ruin_warm",
+      "weight": 2
+    }
+  ]
+}

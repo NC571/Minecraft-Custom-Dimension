@@ -1,0 +1,21 @@
+{
+  "placement": {
+    "type": "minecraft:random_spread",
+    "spread_type": "linear",
+    "salt": 165745295,
+    "separation": 4,
+    "spacing": 20,
+    "frequency_reduction_method": "default",
+    "frequency": 1
+  },
+  "structures": [
+    {
+      "structure": "lushbadlands:lush_mineshaft",
+      "weight": 1
+    },
+    {
+      "structure": "lushbadlands:lush_mineshaft_burried",
+      "weight": 1
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "placement": {
+    "type": "minecraft:random_spread",
+    "spread_type": "linear",
+    "salt": 165745295,
+    "separation": 2,
+    "spacing": 8,
+    "frequency_reduction_method": "default",
+    "frequency": 1
+  },
+  "structures": [
+    {
+      "structure": "lushbadlands:mesa_airship",
+      "weight": 1
+    }
+  ]
+}

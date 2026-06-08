@@ -1,0 +1,20 @@
+{
+  "feature": "lushbadlands:mesa_debris",
+  "placement": [
+    {
+      "type": "minecraft:in_square"
+    },
+    {
+      "type": "minecraft:height_range",
+      "height": {
+        "type": "minecraft:uniform",
+        "max_inclusive": {
+          "absolute": 256
+        },
+        "min_inclusive": {
+          "absolute": 96
+        }
+      }
+    }
+  ]
+}
