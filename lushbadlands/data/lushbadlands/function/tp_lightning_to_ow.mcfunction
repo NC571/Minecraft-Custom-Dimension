@@ -1,0 +1,1 @@
+execute as @a[distance=..2] at @s run execute in minecraft:overworld run tp @s ~ ~ ~

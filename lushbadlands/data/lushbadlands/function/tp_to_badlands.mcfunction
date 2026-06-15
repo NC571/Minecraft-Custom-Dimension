@@ -1,0 +1,1 @@
+execute in minecraft:overworld as @e[type=lightning_bolt,name=tp_lightning_lb] at @s run function lushbadlands:tp_lightning_to_lb

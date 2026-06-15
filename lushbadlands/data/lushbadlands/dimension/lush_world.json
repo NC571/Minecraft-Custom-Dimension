@@ -18,7 +18,7 @@
           }
         },
         {
-          "biome": "minecraft:lush_caves",
+          "biome": "lushbadlands:mesa_cave",
           "parameters": {
             "temperature": 0,
             "humidity": 0,

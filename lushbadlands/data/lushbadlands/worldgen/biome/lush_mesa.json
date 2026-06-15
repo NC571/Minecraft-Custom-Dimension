@@ -79,8 +79,7 @@
       "minecraft:disk_sand",
       "minecraft:disk_clay",
       "minecraft:disk_gravel",
-      "lushbadlands:mesa_debris_small",
-      "minecraft:ore_ancient_debris_large"
+      "lushbadlands:mesa_debris_small"
     ],
     [],
     [
@@ -92,6 +91,7 @@
       "lushbadlands:trees_lush_mesa",
       "minecraft:vines",
       "minecraft:glow_lichen",
+      "lushbadlands:mesa_lichen",
       "minecraft:patch_grass_badlands",
       "minecraft:patch_dry_grass_badlands",
       "minecraft:patch_dead_bush_badlands",

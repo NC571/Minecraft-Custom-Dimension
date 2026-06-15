@@ -1,0 +1,1 @@
+execute in lushbadlands:lush_world as @e[type=lightning_bolt,name=tp_lightning_ow] at @s run function lushbadlands:tp_lightning_to_ow
