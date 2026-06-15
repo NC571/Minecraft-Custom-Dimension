@@ -25,7 +25,7 @@
     "minecraft:cave_extra_underground",
     "minecraft:canyon"
   ],
-  "downfall": 0.5,
+  "downfall": 0.75,
   "effects": {
     "water_color": "#43d5ee"
   },
