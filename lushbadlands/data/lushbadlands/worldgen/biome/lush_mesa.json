@@ -78,13 +78,13 @@
       "lushbadlands:mesa_trees",
       "minecraft:vines",
       "minecraft:glow_lichen",
+      "minecraft:flower_warm",
       "lushbadlands:mesa_lichen",
       "minecraft:patch_grass_badlands",
       "minecraft:patch_dry_grass_badlands",
       "minecraft:patch_dead_bush_badlands",
       "minecraft:brown_mushroom_normal",
       "minecraft:red_mushroom_normal",
-      "minecraft:flower_default",
       "minecraft:patch_sugar_cane_badlands",
       "minecraft:patch_melon",
       "minecraft:patch_cactus_decorated",
@@ -117,7 +117,7 @@
     "monster": [
       {
         "type": "minecraft:phantom",
-        "weight": 7,
+        "weight": 6,
         "minCount": 1,
         "maxCount": 3
       },
@@ -125,7 +125,7 @@
         "type": "minecraft:cave_spider",
         "maxCount": 4,
         "minCount": 1,
-        "weight": 25
+        "weight": 30
       }
     ],
     "underground_water_creature": [],
