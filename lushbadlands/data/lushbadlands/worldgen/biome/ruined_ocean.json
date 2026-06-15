@@ -36,6 +36,7 @@
       "minecraft:lake_lava_surface"
     ],
     [
+      "lushbadlands:prisberg",
       "minecraft:amethyst_geode"
     ],
     [
@@ -85,6 +86,7 @@
     [
       "minecraft:glow_lichen",
       "lushbadlands:ruined_weeds",
+      "lushbadlands:ruined_trees",
       "minecraft:trees_water",
       "minecraft:flower_default",
       "minecraft:patch_dry_grass_badlands",

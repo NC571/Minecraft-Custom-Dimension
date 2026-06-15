@@ -1,5 +1,5 @@
 {
-  "feature": "lushbadlands:mesa_tree",
+  "feature": "lushbadlands:mesa_acacia",
   "placement": [
     {
       "type": "minecraft:block_predicate_filter",

@@ -15,34 +15,22 @@
           "then": {
             "type": "minecraft:simple_state_provider",
             "state": {
-              "Name": "minecraft:dirt"
+              "Name": "minecraft:sand"
             }
           }
         }
       ]
     },
-    "decorators": [
-      {
-        "type": "minecraft:leave_vine",
-        "probability": 0.25
-      },
-      {
-        "type": "minecraft:trunk_vine"
-      },
-      {
-        "type": "minecraft:beehive",
-        "probability": 0.01
-      }
-    ],
+    "decorators": [],
     "foliage_placer": {
       "type": "minecraft:acacia_foliage_placer",
       "offset": 0,
-      "radius": 2
+      "radius": 3
     },
     "foliage_provider": {
       "type": "minecraft:simple_state_provider",
       "state": {
-        "Name": "minecraft:acacia_leaves",
+        "Name": "minecraft:jungle_leaves",
         "Properties": {
           "distance": "7",
           "persistent": "false",
@@ -53,20 +41,20 @@
     "ignore_vines": true,
     "minimum_size": {
       "type": "minecraft:two_layers_feature_size",
-      "limit": 1,
+      "limit": 3,
       "lower_size": 0,
-      "upper_size": 2
+      "upper_size": 3
     },
     "trunk_placer": {
       "type": "minecraft:forking_trunk_placer",
-      "base_height": 5,
-      "height_rand_a": 2,
-      "height_rand_b": 2
+      "base_height": 7,
+      "height_rand_a": 4,
+      "height_rand_b": 6
     },
     "trunk_provider": {
       "type": "minecraft:simple_state_provider",
       "state": {
-        "Name": "minecraft:acacia_log",
+        "Name": "minecraft:mangrove_log",
         "Properties": {
           "axis": "y"
         }

@@ -1,7 +1,7 @@
 {
   "type": "minecraft:random_selector",
   "config": {
-    "default": "lushbadlands:mesa_tree",
+    "default": "lushbadlands:mesa_acacia",
     "features": [
       {
         "chance": 0.5,
