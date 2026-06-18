@@ -1,0 +1,142 @@
+{
+  "type": "minecraft:geode",
+  "config": {
+    "blocks": {
+      "alternate_inner_layer_provider": {
+        "type": "minecraft:weighted_state_provider",
+        "entries": [
+          {
+            "weight": 1,
+            "data": {
+              "Name": "minecraft:honey_block"
+            }
+          },
+          {
+            "weight": 1,
+            "data": {
+              "Name": "minecraft:shroomlight"
+            }
+          }
+        ]
+      },
+      "cannot_replace": "#minecraft:features_cannot_replace",
+      "filling_provider": {
+        "type": "minecraft:simple_state_provider",
+        "state": {
+          "Name": "minecraft:air"
+        }
+      },
+      "inner_layer_provider": {
+        "type": "minecraft:simple_state_provider",
+        "state": {
+          "Name": "minecraft:honeycomb_block"
+        }
+      },
+      "inner_placements": [
+        {
+          "Name": "minecraft:bee_nest",
+          "Properties": {
+            "facing": "north",
+            "honey_level": "3"
+          }
+        },
+        {
+          "Name": "minecraft:bee_nest",
+          "Properties": {
+            "facing": "south",
+            "honey_level": "2"
+          }
+        },
+        {
+          "Name": "minecraft:bee_nest",
+          "Properties": {
+            "facing": "west",
+            "honey_level": "1"
+          }
+        },
+        {
+          "Name": "minecraft:bee_nest",
+          "Properties": {
+            "facing": "east",
+            "honey_level": "4"
+          }
+        }
+      ],
+      "invalid_blocks": "#minecraft:geode_invalid_blocks",
+      "middle_layer_provider": {
+        "type": "minecraft:weighted_state_provider",
+        "entries": [
+          {
+            "weight": 10,
+            "data": {
+              "Name": "minecraft:honeycomb_block"
+            }
+          },
+          {
+            "weight": 1,
+            "data": {
+              "Name": "minecraft:honey_block",
+              "Properties": {}
+            }
+          }
+        ]
+      },
+      "outer_layer_provider": {
+        "type": "minecraft:weighted_state_provider",
+        "entries": [
+          {
+            "weight": 3,
+            "data": {
+              "Name": "minecraft:honeycomb_block"
+            }
+          },
+          {
+            "weight": 1,
+            "data": {
+              "Name": "minecraft:stripped_birch_wood"
+            }
+          },
+          {
+            "weight": 1,
+            "data": {
+              "Name": "minecraft:stripped_oak_wood"
+            }
+          }
+        ]
+      }
+    },
+    "crack": {
+      "base_crack_size": 2,
+      "crack_point_offset": 4,
+      "generate_crack_chance": 1
+    },
+    "distribution_points": {
+      "type": "minecraft:uniform",
+      "max_inclusive": 4,
+      "min_inclusive": 3
+    },
+    "invalid_blocks_threshold": 1,
+    "layers": {
+      "filling": 1.7,
+      "inner_layer": 2.2,
+      "middle_layer": 3.2,
+      "outer_layer": 4.2
+    },
+    "max_gen_offset": 16,
+    "min_gen_offset": -16,
+    "noise_multiplier": 0.05,
+    "outer_wall_distance": {
+      "type": "minecraft:uniform",
+      "max_inclusive": 6,
+      "min_inclusive": 4
+    },
+    "placements_require_layer0_alternate": true,
+    "point_offset": {
+      "type": "minecraft:uniform",
+      "max_inclusive": 2,
+      "min_inclusive": 1
+    },
+    "use_alternate_layer0_chance": 0.083,
+    "use_potential_placements_chance": 0.35
+  }
+}

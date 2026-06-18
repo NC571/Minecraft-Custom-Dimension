@@ -1,9 +1,9 @@
 {
-  "feature": "lushbadlands:mesa_debris",
+  "feature": "lushbadlands:molten_diamond",
   "placement": [
     {
       "type": "minecraft:count",
-      "count": 40
+      "count": 75
     },
     {
       "type": "minecraft:in_square"
@@ -16,7 +16,7 @@
           "below_top": 0
         },
         "min_inclusive": {
-          "absolute": 96
+          "absolute": 10
         }
       }
     },

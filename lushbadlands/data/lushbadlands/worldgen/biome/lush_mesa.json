@@ -27,7 +27,8 @@
       "minecraft:lake_lava_surface"
     ],
     [
-      "minecraft:amethyst_geode"
+      "minecraft:amethyst_geode",
+      "lushbadlands:bee_nest"
     ],
     [
       "minecraft:monster_room",
@@ -66,7 +67,7 @@
       "minecraft:disk_sand",
       "minecraft:disk_clay",
       "minecraft:disk_gravel",
-      "lushbadlands:mesa_debris"
+      "lushbadlands:mesa_mud"
     ],
     [],
     [
@@ -103,6 +104,12 @@
       {
         "type": "minecraft:sniffer",
         "maxCount": 1,
+        "minCount": 1,
+        "weight": 1
+      },
+      {
+        "type": "minecraft:bee",
+        "maxCount": 3,
         "minCount": 1,
         "weight": 1
       },

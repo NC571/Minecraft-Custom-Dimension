@@ -1,8 +1,9 @@
 {
  "values": [
     "lushbadlands:phantom_spawn", 
-    "lushbadlands:dolphin_spawn", 
+    "lushbadlands:dolphin_spawn",
+    "lushbadlands:skeleton_spawn",
     "lushbadlands:tp_to_overworld", 
     "lushbadlands:tp_to_badlands"
-]
+    ]
 }

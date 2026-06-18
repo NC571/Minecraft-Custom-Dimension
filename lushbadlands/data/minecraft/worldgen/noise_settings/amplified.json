@@ -1288,7 +1288,8 @@
                               "if_true": {
                                 "type": "minecraft:biome",
                                 "biome_is": [
-                                  "minecraft:stony_peaks"
+                                  "minecraft:stony_peaks",
+                                  "lushbadlands:molten_peaks"
                                 ]
                               },
                               "then_run": {
@@ -1323,7 +1324,8 @@
                               "if_true": {
                                 "type": "minecraft:biome",
                                 "biome_is": [
-                                  "minecraft:stony_shore"
+                                  "minecraft:stony_shore",
+                                  "lushbadlands:molten_peaks"
                                 ]
                               },
                               "then_run": {
@@ -2065,7 +2067,8 @@
                               "if_true": {
                                 "type": "minecraft:biome",
                                 "biome_is": [
-                                  "minecraft:stony_peaks"
+                                  "minecraft:stony_peaks",
+                                  "lushbadlands:molten_peaks"
                                 ]
                               },
                               "then_run": {

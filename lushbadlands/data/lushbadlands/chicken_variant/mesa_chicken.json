@@ -1,0 +1,14 @@
+{
+  "model": "cold",
+  "asset_id": "lushbadlands:chicken2",
+  "baby_asset_id": "lushbadlands:chicken2_baby.png",
+  "spawn_conditions": [
+    {
+      "condition": {
+        "type": "minecraft:biome",
+        "biomes": "lushbadlands:lush_mesa"
+      },
+      "priority": 1
+    }
+  ]
+}
