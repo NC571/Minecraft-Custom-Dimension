@@ -8,10 +8,6 @@
   },
   "structures": [
     {
-      "structure": "lushbadlands:ocean_ruin_cold",
-      "weight": 1
-    },
-    {
       "structure": "lushbadlands:ocean_ruin_warm",
       "weight": 2
     }

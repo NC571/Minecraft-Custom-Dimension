@@ -18,7 +18,8 @@
       }
     },
     "minecraft:visual/sky_color": "#7ba4ff",
-    "minecraft:visual/water_fog_color": "#041f33"
+    "minecraft:visual/water_fog_color": "#041f33",
+    "minecraft:gameplay/monsters_burn": false
   },
   "carvers": [
     "minecraft:cave",
@@ -108,7 +109,14 @@
   "spawners": {
     "ambient": [],
     "axolotls": [],
-    "creature": [],
+    "creature": [
+        {
+          "type": "minecraft:snow_golem",
+          "maxCount": 1,
+          "minCount": 1,
+          "weight": 5
+        }
+    ],
     "misc": [],
     "monster": [
       {

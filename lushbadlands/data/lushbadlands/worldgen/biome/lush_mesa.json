@@ -7,8 +7,8 @@
         "sound": "minecraft:music.creative"
       }
     },
-    "minecraft:gameplay/snow_golem_melts": true,
-    "minecraft:visual/sky_color": "#6eb1ff"
+    "minecraft:visual/sky_color": "#6eb1ff",
+    "minecraft:gameplay/monsters_burn": true
   },
   "carvers": [
     "minecraft:cave",

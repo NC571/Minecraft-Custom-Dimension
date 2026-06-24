@@ -1,1 +1,0 @@
-execute in lushbadlands:lush_world as @e[type=skeleton,tag=!custom_skeleton,distance=0..] at @s run function lushbadlands:init_skeleton

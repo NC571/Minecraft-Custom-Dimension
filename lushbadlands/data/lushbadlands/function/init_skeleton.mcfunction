@@ -8,4 +8,4 @@ execute if score @s sk_rng matches 3 run item replace entity @s weapon.mainhand 
 
 item replace entity @s armor.head with minecraft:leather_helmet
 team join invisNames @s
-tag @s add custom_skeleton
+tag @s add custom_mob

@@ -1289,6 +1289,7 @@
                                 "type": "minecraft:biome",
                                 "biome_is": [
                                   "minecraft:stony_peaks",
+                                  "lushbadlands:molten_caves",
                                   "lushbadlands:molten_peaks"
                                 ]
                               },
@@ -1325,6 +1326,7 @@
                                 "type": "minecraft:biome",
                                 "biome_is": [
                                   "minecraft:stony_shore",
+                                  "lushbadlands:molten_caves",
                                   "lushbadlands:molten_peaks"
                                 ]
                               },
@@ -2068,6 +2070,7 @@
                                 "type": "minecraft:biome",
                                 "biome_is": [
                                   "minecraft:stony_peaks",
+                                  "lushbadlands:molten_caves",
                                   "lushbadlands:molten_peaks"
                                 ]
                               },

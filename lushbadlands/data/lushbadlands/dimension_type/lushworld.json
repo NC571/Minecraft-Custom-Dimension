@@ -32,9 +32,10 @@
     "minecraft:gameplay/nether_portal_spawns_piglin": false,
     "minecraft:gameplay/respawn_anchor_works": true,
     "minecraft:gameplay/piglins_zombify": false,
+    "minecraft:gameplay/monsters_burn": false,
     "minecraft:visual/ambient_light_color": "#0a0a0a",
     "minecraft:visual/cloud_color": "#ccffffff",
-    "minecraft:visual/cloud_height": 192.33,
+    "minecraft:visual/cloud_height": 256.33,
     "minecraft:visual/fog_color": "#c0d8ff",
     "minecraft:visual/sky_color": "#78a7ff"
   },
@@ -44,9 +45,9 @@
   "has_ender_dragon_fight": false,
   "has_skylight": true,
   "has_fixed_time": false,
-  "height": 384,
+  "height": 416,
   "infiniburn": "#minecraft:infiniburn_overworld",
-  "logical_height": 384,
+  "logical_height": 416,
   "min_y": -64,
   "monster_spawn_block_light_limit": 0,
   "monster_spawn_light_level": {

@@ -28,7 +28,10 @@
         "probability": 0.118093334
       }
     ],
-    "minecraft:visual/fog_color": "#685f70"
+    "minecraft:visual/fog_color": "#685f70",
+    "minecraft:gameplay/creaking_active": true,
+    "minecraft:gameplay/monsters_burn": false,
+    "minecraft:gameplay/increased_fire_burnout": true
   },
   "carvers": [
     "minecraft:cave",
@@ -44,12 +47,12 @@
     [],
     [],
     [],
-    [],
     [
       "minecraft:delta",
       "minecraft:small_basalt_columns",
       "minecraft:large_basalt_columns"
     ],
+    [],
     [],
     [],
     [
@@ -70,13 +73,7 @@
     "axolotls": [],
     "creature": [
       {
-        "type": "minecraft:strider",
-        "maxCount": 2,
-        "minCount": 1,
-        "weight": 60
-      },
-      {
-        "type": "minecraft:creaking",
+        "type": "minecraft:shulker",
         "maxCount": 1,
         "minCount": 1,
         "weight": 10
@@ -85,12 +82,6 @@
         "type": "minecraft:creeper",
         "maxCount": 1,
         "minCount": 1,
-        "weight": 5
-      },
-      {
-        "type": "minecraft:wither_skeleton",
-        "maxCount": 5,
-        "minCount": 2,
         "weight": 5
       }
     ],
@@ -103,10 +94,10 @@
         "weight": 5
       },
       {
-        "type": "minecraft:wither_skeleton",
-        "maxCount": 5,
-        "minCount": 2,
-        "weight": 5
+        "type": "minecraft:shulker",
+        "maxCount": 1,
+        "minCount": 1,
+        "weight": 10
       }
     ],
     "underground_water_creature": [],

@@ -30,6 +30,18 @@
           }
         },
         {
+          "biome": "lushbadlands:molten_caves",
+          "parameters": {
+            "temperature": 0,
+            "humidity": 0,
+            "continentalness": 0.75,
+            "erosion": -0.75,
+            "weirdness": 0,
+            "depth": 1,
+            "offset": 0
+          }
+        },
+        {
           "biome": "lushbadlands:mesa_cave",
           "parameters": {
             "temperature": 0,

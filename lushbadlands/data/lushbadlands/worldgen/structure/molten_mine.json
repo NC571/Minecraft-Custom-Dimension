@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:mineshaft",
+  "biomes": [
+    "lushbadlands:molten_peaks",
+    "lushbadlands:molten_caves"
+  ],
+  "terrain_adaptation": "beard_box",
+  "mineshaft_type": "mesa",
+  "spawn_overrides": {},
+  "step": "vegetal_decoration"
+}
