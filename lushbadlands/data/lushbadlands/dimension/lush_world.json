@@ -64,6 +64,30 @@
             "depth": 0.17,
             "offset": 0
           }
+        },
+        {
+          "biome": "lushbadlands:crimson_plains",
+          "parameters": {
+            "temperature": 1,
+            "humidity": 0,
+            "continentalness": 0.2,
+            "erosion": 0,
+            "weirdness": 0,
+            "depth": 0,
+            "offset": 0
+          }
+        },
+        {
+          "biome": "lushbadlands:super_jungle",
+          "parameters": {
+            "temperature": 1,
+            "humidity": 0,
+            "continentalness": 0.6,
+            "erosion": 0,
+            "weirdness": 0,
+            "depth": -0.5,
+            "offset": 0
+          }
         }
       ]
     },

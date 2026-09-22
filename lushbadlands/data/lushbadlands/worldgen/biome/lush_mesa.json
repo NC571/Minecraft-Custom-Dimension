@@ -90,7 +90,10 @@
       "minecraft:patch_melon",
       "minecraft:patch_cactus_decorated",
       "minecraft:classic_vines_cave_feature",
-      "minecraft:patch_firefly_bush_near_water"
+      "minecraft:patch_firefly_bush_near_water",
+      "minecraft:warm_ocean_vegetation",
+      "minecraft:seagrass_warm",
+      "minecraft:sea_pickle"
     ],
     [
       "minecraft:freeze_top_layer"
