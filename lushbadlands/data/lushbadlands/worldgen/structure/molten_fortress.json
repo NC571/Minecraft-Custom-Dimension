@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:fortress",
+  "biomes": [
+    "lushbadlands:molten_peaks"
+  ],
+  "terrain_adaptation": "beard_box",
+  "spawn_overrides": {
+    "monster": {
+      "bounding_box": "piece",
+      "spawns": [
+        {
+          "type": "minecraft:shulker",
+          "maxCount": 5,
+          "minCount": 5,
+          "weight": 8
+        },
+        {
+          "type": "minecraft:creeper",
+          "maxCount": 3,
+          "minCount": 1,
+          "weight": 2
+        }
+      ]
+    }
+  },
+  "step": "surface_structures"
+}

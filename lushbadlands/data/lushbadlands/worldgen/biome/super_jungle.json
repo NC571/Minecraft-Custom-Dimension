@@ -16,7 +16,7 @@
   ],
   "downfall": 0.8,
   "effects": {
-    "water_color": "#3f76e4"
+    "water_color": "#874efe"
   },
   "features": [
     [],
@@ -66,10 +66,11 @@
       "minecraft:spring_water"
     ],
     [
-      "lushbadlands:ruined_trees",
+      "lushbadlands:super_trees",
       "minecraft:trees_water",
       "minecraft:vines",
       "minecraft:glow_lichen",
+      "lushbadlands:super_flowers",
       "minecraft:flower_warm",
       "minecraft:patch_grass_jungle",
       "minecraft:brown_mushroom_normal",
@@ -86,14 +87,7 @@
   "has_precipitation": true,
   "spawn_costs": {},
   "spawners": {
-    "ambient": [
-      {
-        "type": "minecraft:sniffer",
-        "maxCount": 3,
-        "minCount": 2,
-        "weight": 10
-      }
-    ],
+    "ambient": [],
     "axolotls": [],
     "creature": [
       {
@@ -103,20 +97,33 @@
         "weight": 2
       },
       {
-        "type": "minecraft:ravager",
-        "maxCount": 1,
-        "minCount": 1,
-        "weight": 1
-      },
-      {
         "type": "minecraft:chicken",
         "maxCount": 4,
-        "minCount": 4,
+        "minCount": 2,
         "weight": 10
+      },
+      {
+        "type": "minecraft:frog",
+        "maxCount": 4,
+        "minCount": 1,
+        "weight": 10
+      },
+      {
+        "type": "minecraft:sniffer",
+        "maxCount": 1,
+        "minCount": 1,
+        "weight": 5
       }
     ],
     "misc": [],
-    "monster": [],
+    "monster": [
+        {
+          "type": "minecraft:ravager",
+          "maxCount": 1,
+          "minCount": 0,
+          "weight": 1
+        }
+    ],
     "water_ambient": [],
     "water_creature": []
   },

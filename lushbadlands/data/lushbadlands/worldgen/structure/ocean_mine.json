@@ -1,7 +1,7 @@
 {
   "type": "minecraft:mineshaft",
   "biomes": "lushbadlands:ruined_ocean",
-  "terrain_adaptation": "beard_box",
+  "terrain_adaptation": "beard_thin",
   "mineshaft_type": "mesa",
   "spawn_overrides": {},
   "step": "underground_structures"

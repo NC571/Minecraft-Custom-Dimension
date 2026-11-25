@@ -47,11 +47,7 @@
     [],
     [],
     [],
-    [
-      "minecraft:delta",
-      "minecraft:small_basalt_columns",
-      "minecraft:large_basalt_columns"
-    ],
+    [],
     [],
     [],
     [],
@@ -64,6 +60,11 @@
       "lushbadlands:molten_diamond",
       "lushbadlands:molten_gold",
       "lushbadlands:molten_debris"
+    ],
+    [
+      "minecraft:delta",
+      "minecraft:small_basalt_columns",
+      "minecraft:large_basalt_columns"
     ]
   ],
   "has_precipitation": false,

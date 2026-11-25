@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:jungle_temple",
+  "biomes": "lushbadlands:super_jungle",
+  "terrain_adaptation": "none",
+  "spawn_overrides": {
+    "creature": {
+      "bounding_box": "full",
+      "spawns": [
+        {
+          "weight": 1,
+          "type": "minecraft:pig",
+          "minCount": 3,
+          "maxCount": 5
+        }
+      ]
+    }
+  },
+  "step": "surface_structures"}

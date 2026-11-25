@@ -8,6 +8,7 @@
         "type": "minecraft:biome",
         "biomes": [
           "lushbadlands:lush_mesa",
+          "lushbadlands:super_sparse_jungle",
           "lushbadlands:super_jungle"
         ]
       },

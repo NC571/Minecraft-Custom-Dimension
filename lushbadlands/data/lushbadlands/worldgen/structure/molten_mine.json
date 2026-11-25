@@ -4,7 +4,7 @@
     "lushbadlands:molten_peaks",
     "lushbadlands:molten_caves"
   ],
-  "terrain_adaptation": "beard_box",
+  "terrain_adaptation": "encapsulate",
   "mineshaft_type": "mesa",
   "spawn_overrides": {},
   "step": "vegetal_decoration"

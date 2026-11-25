@@ -1,0 +1,23 @@
+{
+  "assets": {
+    "wild": "minecraft:entity/wolf/skeleton_wolf",
+    "tame": "minecraft:entity/wolf/skeleton_wolf",
+    "angry": "minecraft:entity/wolf/skeleton_wolf_angry"
+  },
+  "baby_assets": {
+    "wild": "minecraft:entity/wolf/skeleton_wolf",
+    "tame": "minecraft:entity/wolf/skeleton_wolf",
+    "angry": "minecraft:entity/wolf/skeleton_wolf_angry"
+  },
+  "spawn_conditions": [
+    {
+      "condition": {
+        "type": "minecraft:biome",
+        "biomes": [
+          "lushbadlands:crimson_plains"
+        ]
+      },
+      "priority": 1
+    }
+  ]
+}

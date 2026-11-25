@@ -1,22 +1,6 @@
 {
-  "type": "minecraft:spike",
+  "type": "minecraft:iceberg",
   "config": {
-    "can_place_on": {
-      "type": "minecraft:matching_blocks",
-      "blocks": [
-        "minecraft:sand",
-        "minecraft:water",
-        "minecraft:prismarine"
-      ]
-    },
-    "can_replace": {
-      "type": "minecraft:matching_blocks",
-      "blocks": [
-        "minecraft:water",
-        "minecraft:sand",
-        "minecraft:sandstone"
-      ]
-    },
     "state": {
       "Name": "minecraft:prismarine"
     }

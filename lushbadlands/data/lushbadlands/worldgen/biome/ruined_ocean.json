@@ -37,7 +37,7 @@
       "minecraft:lake_lava_surface"
     ],
     [
-      "lushbadlands:prisberg",
+      "lushbadlands:prispike",
       "minecraft:amethyst_geode"
     ],
     [
@@ -127,12 +127,6 @@
       },
       {
         "type": "minecraft:guardian",
-        "maxCount": 1,
-        "minCount": 1,
-        "weight": 5
-      },
-      {
-        "type": "minecraft:bogged",
         "maxCount": 1,
         "minCount": 1,
         "weight": 5

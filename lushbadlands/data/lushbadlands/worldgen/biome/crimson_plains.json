@@ -2,6 +2,8 @@
   "attributes": {
     "minecraft:audio/background_music": {},
     "minecraft:visual/fog_color": "#330808",
+    "minecraft:visual/fog_start_distance": 1,
+    "minecraft:visual/fog_end_distance": 128,
     "minecraft:visual/sky_color": "#831100",
     "minecraft:visual/water_fog_color": "#833322",
     "minecraft:visual/water_fog_end_distance": {
@@ -69,8 +71,8 @@
       "minecraft:spring_water"
     ],
     [
+      "lushbadlands:crimson_trees",
       "minecraft:glow_lichen",
-      "minecraft:trees_mangrove",
       "minecraft:patch_grass_normal",
       "minecraft:patch_dead_bush",
       "minecraft:seagrass_swamp"
@@ -97,33 +99,27 @@
         "maxCount": 5,
         "minCount": 2,
         "weight": 10
+      },
+      {
+        "type": "minecraft:wolf",
+        "maxCount": 3,
+        "minCount": 2,
+        "weight": 5
+      },
+      {
+        "type": "minecraft:stray",
+        "maxCount": 4,
+        "minCount": 1,
+        "weight": 10
       }
     ],
     "misc": [],
     "monster": [
       {
-        "type": "minecraft:stray",
-        "maxCount": 4,
-        "minCount": 1,
-        "weight": 50
-      },
-      {
-        "type": "minecraft:illusioner",
-        "maxCount": 4,
-        "minCount": 1,
-        "weight": 1
-      },
-      {
-        "type": "minecraft:tadpole",
-        "maxCount": 1,
-        "minCount": 1,
-        "weight": 1
-      },
-      {
         "type": "minecraft:vex",
         "maxCount": 4,
         "minCount": 1,
-        "weight": 30
+        "weight": 5
       }
     ]
   },

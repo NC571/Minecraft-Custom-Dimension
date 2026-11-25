@@ -1,0 +1,16 @@
+{
+  "asset_id": "minecraft:entity/frog/frog_tree",
+  "spawn_conditions": [
+    {
+      "condition": {
+        "type": "minecraft:biome",
+        "biomes": [
+          "lushbadlands:super_jungle",
+          "lushbadlands:super_sparse_jungle",
+          "lushbadlands:lush_mesa"
+        ]
+      },
+      "priority": 1
+    }
+  ]
+}
