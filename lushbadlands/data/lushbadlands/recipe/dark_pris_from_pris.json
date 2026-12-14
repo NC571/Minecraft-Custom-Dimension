@@ -6,12 +6,12 @@
     "W": "minecraft:prismarine"
   },
   "pattern": [
-    "W",
-    "#",
-    "W"
+    "WWW",
+    "W#W",
+    "WWW"
   ],
   "result": {
-    "count": 2,
+    "count": 8,
     "id": "minecraft:dark_prismarine"
   }
 }
