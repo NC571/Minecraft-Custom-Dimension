@@ -2,7 +2,17 @@
   "type": "minecraft:geode",
   "blocks": {
     "alternate_inner_layer_provider": {
-      "id": "minecraft:shroomlight"
+      "type": "minecraft:weighted",
+      "entries": [
+        {
+          "weight": 1,
+          "data": "minecraft:honey_block"
+        },
+        {
+          "weight": 1,
+          "data": "minecraft:shroomlight"
+        }
+      ]
     },
     "cannot_replace": "#minecraft:features_cannot_replace",
     "filling_provider": {
@@ -12,18 +22,61 @@
       "id": "minecraft:honeycomb_block"
     },
     "inner_placements": [
-      "minecraft:bee_nest"
+      {
+        "id": "minecraft:bee_nest",
+        "properties": {
+          "facing": "north",
+          "honey_level": "3"
+        }
+      },
+      {
+        "id": "minecraft:bee_nest",
+        "properties": {
+          "facing": "south",
+          "honey_level": "3"
+        }
+      },
+      {
+        "id": "minecraft:bee_nest",
+        "properties": {
+          "facing": "west",
+          "honey_level": "3"
+        }
+      },
+      {
+        "id": "minecraft:bee_nest",
+        "properties": {
+          "facing": "east",
+          "honey_level": "3"
+        }
+      }
     ],
     "invalid_blocks": "#minecraft:geode_invalid_blocks",
     "middle_layer_provider": {
       "id": "minecraft:honeycomb_block"
     },
     "outer_layer_provider": {
-      "id": "minecraft:stripped_birch_wood"
+      "type": "minecraft:weighted",
+      "entries": [
+        {
+          "weight": 3,
+          "data": "minecraft:honeycomb_block"
+        },
+        {
+          "weight": 1,
+          "data": "minecraft:stripped_birch_wood"
+        },
+        {
+          "weight": 1,
+          "data": "minecraft:stripped_oak_wood"
+        }
+      ]
     }
   },
   "crack": {
-    "generate_crack_chance": 0.95
+    "generate_crack_chance": 1,
+    "base_crack_size": 2,
+    "crack_point_offset": 4
   },
   "invalid_blocks_threshold": 1,
   "layers": {},
@@ -32,5 +85,5 @@
     "max_inclusive": 6,
     "min_inclusive": 4
   },
-  "use_alternate_layer0_chance": 0.083
+  "use_alternate_layer0_chance": 0.01
 }

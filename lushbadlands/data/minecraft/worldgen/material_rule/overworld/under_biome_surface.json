@@ -42,6 +42,7 @@
             "type": "minecraft:biome",
             "biome_is": [
               "minecraft:stony_peaks",
+              "lushbadlands:molten_caves",
               "lushbadlands:molten_peaks"
             ]
           },
