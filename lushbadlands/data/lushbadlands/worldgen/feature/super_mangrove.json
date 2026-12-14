@@ -1,0 +1,123 @@
+{
+  "type": "minecraft:tree",
+  "below_trunk_provider": {
+    "type": "minecraft:simple",
+    "state": "minecraft:jungle_wood"
+  },
+  "decorators": [
+    {
+      "type": "minecraft:leave_vine",
+      "probability": 0.125
+    },
+    {
+      "type": "minecraft:beehive",
+      "probability": 0.01
+    },
+    {
+      "type": "minecraft:attached_to_leaves",
+      "probability": 1,
+      "exclusion_radius_xz": 1,
+      "exclusion_radius_y": 0,
+      "required_empty_blocks": 1,
+      "block_provider": {
+        "type": "minecraft:simple",
+        "state": {
+          "id": "minecraft:jungle_leaves"
+        }
+      },
+      "directions": [
+        "up",
+        "down"
+      ]
+    }
+  ],
+  "foliage_placer": {
+    "type": "minecraft:mega_pine_foliage_placer",
+    "offset": 1,
+    "radius": 5,
+    "crown_height": {
+      "type": "minecraft:uniform",
+      "min_inclusive": 2,
+      "max_inclusive": 4
+    }
+  },
+  "foliage_provider": {
+    "type": "minecraft:simple",
+    "state": {
+      "id": "minecraft:jungle_leaves"
+    }
+  },
+  "ignore_vines": true,
+  "minimum_size": {
+    "type": "minecraft:two_layers_feature_size",
+    "limit": 3,
+    "upper_size": 2
+  },
+  "root_placer": {
+    "type": "minecraft:mangrove_root_placer",
+    "above_root_placement": {
+      "above_root_placement_chance": 0.5,
+      "above_root_provider": {
+        "type": "minecraft:simple",
+        "state": {
+          "id": "minecraft:moss_carpet"
+        }
+      }
+    },
+    "mangrove_root_placement": {
+      "can_grow_through": "#minecraft:mangrove_roots_can_grow_through",
+      "max_root_length": 24,
+      "max_root_width": 12,
+      "muddy_roots_in": [],
+      "muddy_roots_provider": {
+        "type": "minecraft:simple",
+        "state": {
+          "id": "minecraft:jungle_wood"
+        }
+      },
+      "random_skew_chance": 0.3
+    },
+    "root_provider": {
+      "type": "minecraft:simple",
+      "state": {
+        "id": "minecraft:jungle_wood"
+      }
+    },
+    "trunk_offset_y": {
+      "type": "minecraft:uniform",
+      "max_inclusive": 7,
+      "min_inclusive": 3
+    }
+  },
+  "trunk_placer": {
+    "type": "minecraft:cherry_trunk_placer",
+    "base_height": 5,
+    "height_rand_a": 3,
+    "height_rand_b": 10,
+    "branch_count": {
+      "type": "minecraft:biased_to_bottom",
+      "min_inclusive": 1,
+      "max_inclusive": 3
+    },
+    "branch_horizontal_length": {
+      "type": "minecraft:uniform",
+      "min_inclusive": 3,
+      "max_inclusive": 6
+    },
+    "branch_start_offset_from_top": {
+      "min_inclusive": -5,
+      "max_inclusive": 0
+    },
+    "branch_end_offset_from_top": {
+      "type": "minecraft:uniform",
+      "min_inclusive": 0,
+      "max_inclusive": 5
+    }
+  },
+  "trunk_provider": {
+    "type": "minecraft:simple",
+    "state": {
+      "id": "minecraft:jungle_wood"
+    }
+  }
+}

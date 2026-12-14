@@ -29,6 +29,8 @@
       }
     ],
     "minecraft:visual/fog_color": "#685f70",
+    "minecraft:visual/fog_start_distance": 1,
+    "minecraft:visual/fog_end_distance": 128,
     "minecraft:gameplay/creaking_active": true,
     "minecraft:gameplay/monsters_burn": false,
     "minecraft:gameplay/increased_fire_burnout": true
@@ -41,7 +43,7 @@
   ],
   "downfall": 0,
   "effects": {
-    "water_color": "#3f76e4"
+    "water_color": "#574a49"
   },
   "features": [
     [],
@@ -53,7 +55,6 @@
     [],
     [
       "lushbadlands:molten_lava",
-      "lushbadlands:molten_magma",
       "lushbadlands:molten_basalt",
       "lushbadlands:molten_blackstone",
       "lushbadlands:molten_deepslate",

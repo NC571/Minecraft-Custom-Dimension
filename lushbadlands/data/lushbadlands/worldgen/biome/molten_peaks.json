@@ -29,9 +29,34 @@
       }
     ],
     "minecraft:visual/fog_color": "#685f70",
+    "minecraft:visual/fog_start_distance": 0,
+    "minecraft:visual/fog_end_distance": 128,
     "minecraft:gameplay/creaking_active": true,
     "minecraft:gameplay/monsters_burn": false,
-    "minecraft:gameplay/increased_fire_burnout": true
+    "minecraft:gameplay/increased_fire_burnout": true,
+    "minecraft:visual/sky_color": "#685f70",
+    "minecraft:gameplay/natural_mob_spawns": {
+      "spawns_by_category": {
+        "creature": [
+          {
+            "weight": 1,
+            "type": "minecraft:shulker",
+            "count": 1
+          },
+          {
+            "weight": 1,
+            "type": "minecraft:creeper",
+            "count": 1
+          },
+          {
+            "weight": 1,
+            "type": "minecraft:magma_cube",
+            "count": 1
+          }
+        ]
+      },
+      "spawn_costs": {}
+    }
   },
   "carvers": [
     "minecraft:cave",
@@ -41,7 +66,7 @@
   ],
   "downfall": 0,
   "effects": {
-    "water_color": "#3f76e4"
+    "water_color": "#574a49"
   },
   "features": [
     [],
@@ -53,7 +78,6 @@
     [],
     [
       "lushbadlands:molten_lava",
-      "lushbadlands:molten_magma",
       "lushbadlands:molten_basalt",
       "lushbadlands:molten_blackstone",
       "lushbadlands:molten_deepslate",
@@ -68,48 +92,5 @@
     ]
   ],
   "has_precipitation": false,
-  "spawn_costs": {},
-  "spawners": {
-    "ambient": [],
-    "axolotls": [],
-    "creature": [
-      {
-        "type": "minecraft:shulker",
-        "maxCount": 1,
-        "minCount": 1,
-        "weight": 10
-      },
-      {
-        "type": "minecraft:ghast",
-        "maxCount": 1,
-        "minCount": 1,
-        "weight": 5
-      },
-      {
-        "type": "minecraft:magma_cube",
-        "maxCount": 1,
-        "minCount": 1,
-        "weight": 5
-      }
-    ],
-    "misc": [],
-    "monster": [
-      {
-        "type": "minecraft:ghast",
-        "maxCount": 1,
-        "minCount": 1,
-        "weight": 5
-      },
-      {
-        "type": "minecraft:shulker",
-        "maxCount": 1,
-        "minCount": 1,
-        "weight": 10
-      }
-    ],
-    "underground_water_creature": [],
-    "water_ambient": [],
-    "water_creature": []
-  },
   "temperature": 2
 }

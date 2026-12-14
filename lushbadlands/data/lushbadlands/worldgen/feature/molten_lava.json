@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:spring_feature",
+  "hole_count": 1,
+  "requires_block_below": true,
+  "rock_count": 3,
+  "state": {
+    "id": "minecraft:lava"
+  },
+  "valid_blocks": [
+    "minecraft:stone",
+    "minecraft:granite",
+    "minecraft:diorite",
+    "minecraft:andesite",
+    "minecraft:deepslate",
+    "minecraft:calcite",
+    "minecraft:blackstone",
+    "minecraft:basalt",
+    "minecraft:magma_block"
+  ]
+}

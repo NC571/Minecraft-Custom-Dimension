@@ -9,6 +9,37 @@
     "minecraft:visual/water_fog_end_distance": {
       "argument": 0.85,
       "modifier": "multiply"
+    },
+    "minecraft:gameplay/natural_mob_spawns": {
+      "spawns_by_category": {
+        "creature": [
+          {
+            "weight": 10,
+            "type": "minecraft:skeleton_horse",
+            "count": {
+              "type": "minecraft:uniform",
+              "min_inclusive": 1,
+              "max_inclusive": 4
+            }
+          },
+          {
+            "weight": 5,
+            "type": "minecraft:wolf",
+            "count": 1
+          },
+          {
+            "weight": 10,
+            "type": "minecraft:stray",
+            "count": 1
+          },
+          {
+            "weight": 5,
+            "type": "minecraft:vex",
+            "count": 1
+          }
+        ]
+      },
+      "spawn_costs": {}
     }
   },
   "carvers": [
@@ -82,46 +113,5 @@
     ]
   ],
   "has_precipitation": true,
-  "spawn_costs": {},
-  "spawners": {
-    "ambient": [
-      {
-        "weight": 1,
-        "type": "minecraft:bat",
-        "minCount": 1,
-        "maxCount": 3
-      }
-    ],
-    "axolotls": [],
-    "creature": [
-      {
-        "type": "minecraft:skeleton_horse",
-        "maxCount": 5,
-        "minCount": 2,
-        "weight": 10
-      },
-      {
-        "type": "minecraft:wolf",
-        "maxCount": 3,
-        "minCount": 2,
-        "weight": 5
-      },
-      {
-        "type": "minecraft:stray",
-        "maxCount": 4,
-        "minCount": 1,
-        "weight": 10
-      }
-    ],
-    "misc": [],
-    "monster": [
-      {
-        "type": "minecraft:vex",
-        "maxCount": 4,
-        "minCount": 1,
-        "weight": 5
-      }
-    ]
-  },
   "temperature": 0.8
 }

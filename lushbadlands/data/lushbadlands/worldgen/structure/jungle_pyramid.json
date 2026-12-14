@@ -9,10 +9,10 @@
         {
           "weight": 1,
           "type": "minecraft:pig",
-          "minCount": 3,
-          "maxCount": 5
+          "count": 2
         }
       ]
     }
   },
-  "step": "surface_structures"}
+  "step": "surface_structures"
+}

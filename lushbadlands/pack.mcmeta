@@ -14,64 +14,25 @@
     "entries": [
       {
         "directory": "deprecated",
-    "min_format": [
-      101,
-      1
-    ],
-    "max_format": [
-      101,
-      1
-    ]
+        "min_format": [
+          101,
+          1
+        ],
+        "max_format": [
+          101,
+          1
+        ]
       },
       {
         "directory": "overlay.compat",
-    "min_format": [
-      101,
-      1
-    ],
-    "max_format": [
-      101,
-      1
-    ]
-      }
-    ]
-  },
-  "neoforge:overlays": {
-    "entries": [
-      {
-        "directory": "overlay.lithostitched",
-    "min_format": [
-      101,
-      1
-    ],
-    "max_format": [
-      101,
-      1
-    ],
-        "neoforge:conditions": [
-          {
-            "type": "neoforge:mod_loaded",
-            "modid": "lithostitched"
-          }
+        "min_format": [
+          101,
+          1
+        ],
+        "max_format": [
+          101,
+          1
         ]
-      }
-    ]
-  },
-  "fabric:overlays": {
-    "entries": [
-      {
-        "directory": "overlay.lithostitched",
-        "condition": {
-          "condition": "fabric:and",
-          "values": [
-            {
-              "condition": "fabric:all_mods_loaded",
-              "values": [
-                "lithostitched"
-              ]
-            }
-          ]
-        }
       }
     ]
   }

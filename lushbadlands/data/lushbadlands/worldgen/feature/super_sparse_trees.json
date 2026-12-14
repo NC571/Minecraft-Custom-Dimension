@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:random_selector",
+    "default": "lushbadlands:mangrove_thicket",
+    "features": [
+      {
+        "chance": 0.025,
+        "feature": "lushbadlands:super_mangrove"
+      },
+      {
+        "chance": 0.05,
+        "feature": "lushbadlands:super_small_jtree"
+      }
+    ]
+}

@@ -7,7 +7,28 @@
         "sound": "minecraft:music.overworld.sparse_jungle"
       }
     },
-    "minecraft:visual/sky_color": "#77a8ff"
+    "minecraft:visual/sky_color": "#77a8ff",
+    "minecraft:gameplay/natural_mob_spawns": {
+      "spawns_by_category": {
+        "creature": [
+          {
+            "weight": 10,
+            "type": "minecraft:frog",
+            "count": {
+              "type": "minecraft:uniform",
+              "min_inclusive": 1,
+              "max_inclusive": 2
+            }
+          },
+          {
+            "weight": 10,
+            "type": "minecraft:parrot",
+            "count": 1
+          }
+        ]
+      },
+      "spawn_costs": {}
+    }
   },
   "carvers": [
     "minecraft:cave",
@@ -87,28 +108,5 @@
     ]
   ],
   "has_precipitation": true,
-  "spawn_costs": {},
-  "spawners": {
-    "ambient": [],
-    "axolotls": [],
-    "creature": [
-      {
-        "weight": 10,
-        "type": "minecraft:frog",
-        "minCount": 1,
-        "maxCount": 3
-      },
-      {
-        "weight": 10,
-        "type": "minecraft:parrot",
-        "minCount": 1,
-        "maxCount": 2
-      }
-    ],
-    "misc": [],
-    "monster": [],
-    "water_ambient": [],
-    "water_creature": []
-  },
   "temperature": 1.75
 }

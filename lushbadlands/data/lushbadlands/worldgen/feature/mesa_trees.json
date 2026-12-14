@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:random_selector",
+    "default": "lushbadlands:mesa_acacia",
+    "features": [
+      {
+        "chance": 0.5,
+        "feature": "lushbadlands:mesa_bush"
+      },
+      {
+        "chance": 0.0125,
+        "feature": "minecraft:fallen_jungle_tree"
+      }
+    ]
+
+}

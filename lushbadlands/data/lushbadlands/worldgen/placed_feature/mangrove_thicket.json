@@ -6,10 +6,7 @@
       "predicate": {
         "type": "minecraft:would_survive",
         "state": {
-          "Name": "minecraft:oak_sapling",
-          "Properties": {
-            "stage": "0"
-          }
+          "id": "minecraft:oak_sapling"
         }
       }
     }
